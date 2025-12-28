@@ -1,0 +1,4 @@
+USE mydb;
+
+SELECT o.id, o.`date`, YEAR(o.`date` ), MONTH(o.`date` ), DAY(o.`date`)
+FROM orders o;

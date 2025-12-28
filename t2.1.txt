@@ -1,0 +1,4 @@
+USE mydb;
+
+SELECT o.id, o.`date` as original_date, ADDDATE(o.`date`, INTERVAL 1 DAY) as new_date
+FROM orders o;

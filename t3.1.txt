@@ -1,0 +1,4 @@
+USE mydb;
+
+SELECT o.id, o.`date` as original_date, UNIX_TIMESTAMP(o.`date` ) as timestamp_seconds
+FROM orders o;
